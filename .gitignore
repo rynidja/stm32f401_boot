@@ -1,0 +1,6 @@
+.gdb_history
+.asm-lsp.toml
+.cache/
+compile_commands.json
+dist/
+*.svd
